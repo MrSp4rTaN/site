@@ -41,7 +41,7 @@
     <section class="hero">
       <div class="hero-inner">
         <div class="hero-copy"><div class="eyebrow">Thoughtful things. Better living.</div><h1>Good finds for everyday life.</h1><p>Meet the pieces that make your day a little easier, a little calmer, and a lot more considered.</p><button class="primary" onclick="document.querySelector('#shop').scrollIntoView({behavior:'smooth'})">EXPLORE THE COLLECTION ↗</button></div>
-        <div class="hero-art"><img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1200&q=85" alt="Minimal modern home interior"><div class="hero-tag">MADE FOR<br>YOUR EVERYDAY</div></div>
+        <div class="hero-art"><img src="assets/hero-interior.svg" alt="Minimal modern home interior"><div class="hero-tag">MADE FOR<br>YOUR EVERYDAY</div></div>
       </div>
     </section>
     <section class="trust"><div><b>✳ Curated selection</b>Only the things worth keeping</div><div><b>↗ Easy returns</b>30 days to change your mind</div><div><b>♧ Secure checkout</b>Your details stay protected</div><div><b>♡ Made to last</b>Quality over quantity</div></section>
@@ -50,7 +50,7 @@
       <div class="filters" id="filters"><button class="filter active" data-category="All">Everything</button><button class="filter" data-category="Lifestyle">Lifestyle</button><button class="filter" data-category="Tech">Tech</button><button class="filter" data-category="Accessories">Accessories</button><button class="filter" data-category="Home">Home</button></div>
       <div class="products" id="products"></div>
     </section>
-    <section class="feature" id="story"><div class="feature-inner"><div class="feature-image"><img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1000&q=85" alt="Warm, thoughtfully styled living space"></div><div class="feature-copy"><div class="eyebrow">The FORMA point of view</div><h2>Less, but better.</h2><p>We believe the best things earn their place in your everyday. That's why our little collection focuses on useful design, lasting quality, and details that just feel right.</p><button class="primary" onclick="document.querySelector('#shop').scrollIntoView({behavior:'smooth'})">FIND YOUR NEW FAVORITE ↗</button></div></div></section>
+    <section class="feature" id="story"><div class="feature-inner"><div class="feature-image"><img src="assets/feature-room.svg" alt="Warm, thoughtfully styled living space"></div><div class="feature-copy"><div class="eyebrow">The FORMA point of view</div><h2>Less, but better.</h2><p>We believe the best things earn their place in your everyday. That's why our little collection focuses on useful design, lasting quality, and details that just feel right.</p><button class="primary" onclick="document.querySelector('#shop').scrollIntoView({behavior:'smooth'})">FIND YOUR NEW FAVORITE ↗</button></div></div></section>
     <section class="newsletter"><div class="newsletter-inner"><div><h2>Good things in your inbox.</h2><p>New arrivals, thoughtful finds, and 10% off your first order.</p></div><form class="emailform" id="newsletter"><input type="email" placeholder="Your email address" required aria-label="Your email address"><button type="submit">SIGN ME UP ↗</button></form></div></section>
   </main>
   <footer><div class="footer-inner"><span>© 2026 FORMA. Demo storefront for illustration purposes.</span><span><a href="#shop">Shop</a><a href="#story">About</a><a href="mailto:hello@example.com">Contact</a></span></div></footer>
@@ -63,14 +63,14 @@
   <div class="toast" id="toast" role="status"></div>
   <script>
     const products = [
-      {id:1,name:"Everyday Tote",category:"Accessories",price:28,tag:"BESTSELLER",desc:"Your grab-and-go essential",image:"https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=700&q=85"},
-      {id:2,name:"Studio Headphones",category:"Tech",price:89,tag:"NEW",desc:"A quieter kind of focus",image:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=85"},
-      {id:3,name:"Ceramic Pour-Over",category:"Home",price:34,tag:"",desc:"Make mornings a ritual",image:"https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=85"},
-      {id:4,name:"Minimal Watch",category:"Accessories",price:115,tag:"POPULAR",desc:"A timeless everyday piece",image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=85"},
-      {id:5,name:"Desk Light",category:"Home",price:62,tag:"",desc:"A softer glow for late nights",image:"https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=700&q=85"},
-      {id:6,name:"Wireless Speaker",category:"Tech",price:74,tag:"NEW",desc:"Big sound, simple design",image:"https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=700&q=85"},
-      {id:7,name:"Daily Bottle",category:"Lifestyle",price:24,tag:"",desc:"Stay refreshed, wherever",image:"https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=700&q=85"},
-      {id:8,name:"Soft Throw",category:"Home",price:48,tag:"",desc:"Your favorite place to unwind",image:"https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=85"}
+      {id:1,name:"Everyday Tote",category:"Accessories",price:28,tag:"BESTSELLER",desc:"Your grab-and-go essential",image:"assets/tote.svg"},
+      {id:2,name:"Studio Headphones",category:"Tech",price:89,tag:"NEW",desc:"A quieter kind of focus",image:"assets/headphones.svg"},
+      {id:3,name:"Ceramic Pour-Over",category:"Home",price:34,tag:"",desc:"Make mornings a ritual",image:"assets/coffee.svg"},
+      {id:4,name:"Minimal Watch",category:"Accessories",price:115,tag:"POPULAR",desc:"A timeless everyday piece",image:"assets/watch.svg"},
+      {id:5,name:"Desk Light",category:"Home",price:62,tag:"",desc:"A softer glow for late nights",image:"assets/lamp.svg"},
+      {id:6,name:"Wireless Speaker",category:"Tech",price:74,tag:"NEW",desc:"Big sound, simple design",image:"assets/speaker.svg"},
+      {id:7,name:"Daily Bottle",category:"Lifestyle",price:24,tag:"",desc:"Stay refreshed, wherever",image:"assets/bottle.svg"},
+      {id:8,name:"Soft Throw",category:"Home",price:48,tag:"",desc:"Your favorite place to unwind",image:"assets/throw.svg"}
     ];
     let category="All",cart={};
     const money=n=>'$'+n.toFixed(2);
